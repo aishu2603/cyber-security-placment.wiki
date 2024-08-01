@@ -1,6 +1,6 @@
 #DAY 8
 
-##
+## DHCP
 
 STEP 1:Select 3 pc,3 laptop,1 switch and 1 serverand connect them
 ![Screenshot 2024-07-25 100407](https://github.com/user-attachments/assets/24f739b6-3d2c-46d8-98db-5f8b053c6e54)
