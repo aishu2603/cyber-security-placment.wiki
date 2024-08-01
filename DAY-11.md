@@ -3,6 +3,7 @@
 ## creating a wedsite
 
 STEP 1:
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -133,5 +134,8 @@ STEP 1:
 
 
 output:
-![Uploading Screenshot 2024-08-01 122723.png…]()
+![Screenshot 2024-08-01 122723](https://github.com/user-attachments/assets/ad7fe9ee-adcd-4e1e-8892-3e669728d53f)
+
+
+
 
